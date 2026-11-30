@@ -32,7 +32,7 @@ public class JsonSmartProcessor {
     
         if ( jsonStr == null )
             return null;
-        Map<String, Object> jsMap = (Map<String, Object>) new JSONValue( ).parse( jsonStr );
+        Map<String, Object> jsMap = (Map<String, Object>) JSONValue.parse( jsonStr );
         return deserializeInternal( jsMap, c, useCache );
     }
     
